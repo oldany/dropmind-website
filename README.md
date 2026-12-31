@@ -67,7 +67,7 @@ The website itself does not collect email addresses, use analytics or use advert
 - Palette and component language are derived from the DropMind app: navy `#020617`, slate surfaces `#1E293B`, blue accent `#2563EB` / `#4F8CFF`, plus the violet→blue gradient of the app icon.
 - Themes: Auto by default (follows the OS `prefers-color-scheme`), with Dark and Light overrides (stored in `localStorage` under `dropmind-site-theme`).
 - Typography: Instrument Sans for UI/display, JetBrains Mono for technical labels and commands. Both are OFL-licensed; license texts are in `assets/fonts/`.
-- Screenshots: `assets/img/desktop.webp` and `mobile.webp` are captures of the real DropMind 2.0.2 frontend running locally against an isolated temporary data directory, populated with neutral sample content (reserved `example.com` link, `Sample Place`, `sample-notes.pdf`, abstract image). `demo-image.webp` is a locally generated abstract placeholder used in the homepage mockups. No real addresses, personal data or production attachments are shown.
+- Screenshots: `assets/img/desktop.webp` and `mobile.webp` are captures of the real DropMind 2.0.2 frontend running locally against an isolated temporary data directory, populated with neutral sample content (reserved `example.com` link, `Sample Place`, `sample-notes.pdf`, mountain photograph in the image card). `mountain.webp` is the same real mountain photograph used in the descriptive sample card. No real addresses, personal data or production attachments are shown.
 - No analytics, no cookies, no external runtime requests. All assets are local.
 - Production domain: `https://dropmind.eu/` (canonical URL, Open Graph and sitemap).
 
