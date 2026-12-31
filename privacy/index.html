@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-theme-pref="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Notice — DropMind MCP Waitlist — DropMind</title>
+  <meta name="description" content="Privacy notice for the DropMind MCP waitlist: interest responses, optional email updates, consent, Tally, retention, rights and international transfers.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#020617">
+  <meta name="author" content="DropMind Project">
+  <link rel="canonical" href="https://dropmind.eu/privacy/">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DropMind">
+  <meta property="og:url" content="https://dropmind.eu/privacy/">
+  <meta property="og:title" content="Privacy Notice — DropMind MCP Waitlist — DropMind">
+  <meta property="og:description" content="Privacy notice for the DropMind MCP waitlist.">
+  <meta property="og:image" content="https://dropmind.eu/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DropMind — self-hosted capture inbox">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Notice — DropMind MCP Waitlist — DropMind">
+  <meta name="twitter:description" content="Privacy notice for the DropMind MCP waitlist.">
+  <meta name="twitter:image" content="https://dropmind.eu/assets/img/og-image.png">
+
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var pref = 'auto';
+      try {
+        pref = localStorage.getItem('dropmind-site-theme') || 'auto';
+      } catch (e) {}
+      if (pref !== 'dark' && pref !== 'light' && pref !== 'auto') pref = 'auto';
+      var systemLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      var effective = pref === 'auto' ? (systemLight ? 'light' : 'dark') : pref;
+      root.dataset.theme = effective;
+      root.dataset.themePref = pref;
+      var themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) themeMeta.setAttribute('content', effective === 'light' ? '#f1f5f9' : '#020617');
+    })();
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.93 19.07l1.41-1.41"/><path d="M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></symbol>
+  </svg>
+
+  <header class="site-header thanks-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="DropMind — home">
+        <img src="../assets/img/icon-64.png" width="64" height="64" alt="" class="brand-mark">
+        <span class="brand-name">DropMind</span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Theme: Auto. Switch to Dark" title="Theme: Auto. Switch to Dark">
+          <span class="theme-icon" data-theme-icon="dark" aria-hidden="true"><svg class="icon"><use href="#i-moon"></use></svg></span>
+          <span class="theme-icon" data-theme-icon="light" aria-hidden="true"><svg class="icon"><use href="#i-sun"></use></svg></span>
+          <span class="theme-icon" data-theme-icon="auto" aria-hidden="true"><svg class="icon"><use href="#i-monitor"></use></svg></span>
+          <span class="theme-label" data-theme-label>Auto</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="legal-main">
+    <div class="container">
+      <article class="legal-card">
+        <header class="legal-head">
+          <p class="mcp-label mono"><span class="mcp-dot" aria-hidden="true"></span> DropMind Project · Privacy notice</p>
+          <h1>Privacy Notice — DropMind MCP Waitlist</h1>
+          <p class="legal-meta">Last updated: 31 December 2026</p>
+          <p class="legal-intro">This notice explains how personal data are processed when you share your interest in DropMind MCP through the Tally form at <a href="https://tally.so/r/EqLaMA" target="_blank" rel="noopener noreferrer">tally.so/r/EqLaMA</a>.</p>
+        </header>
+
+        <section aria-labelledby="controller">
+          <h2 id="controller">1. Data controller and privacy contact</h2>
+          <p><strong>Public project name:</strong> DropMind Project, operating <a href="https://dropmind.eu/" target="_blank" rel="noopener noreferrer">https://dropmind.eu</a>.</p>
+          <p><strong>Data controller:</strong> Danilo Olivieri, Italy.</p>
+          <p><strong>Privacy contact:</strong> <a href="mailto:info@oldany.it">info@oldany.it</a>.</p>
+        </section>
+
+        <section aria-labelledby="scope">
+          <h2 id="scope">2. Scope of this notice</h2>
+          <p>This notice applies to the DropMind MCP waiting list and related communications. DropMind MCP is a separate commercial product in development; DropMind itself remains free and open source under AGPL-3.0. This notice does not cover DropMind’s open-source software or third-party websites, including Tally’s website and services.</p>
+        </section>
+
+        <section aria-labelledby="purpose">
+          <h2 id="purpose">3. Purposes and legal bases</h2>
+          <p>The waiting list form has two purposes:</p>
+          <ul>
+            <li><strong>Evaluating interest in DropMind MCP.</strong> You can answer the required interest question without leaving an email address. Interest responses are used only to understand overall interest in DropMind MCP and are not used to contact you.</li>
+            <li><strong>Sending information about beta access and product availability.</strong> You receive these communications only if you voluntarily leave your email address and tick the separate consent checkbox.</li>
+          </ul>
+          <p><strong>Legal basis for communications:</strong> your explicit consent (Article 6(1)(a) of the GDPR). You may withdraw your consent at any time as described in section 7.</p>
+          <p><strong>Legal basis for interest responses:</strong> where an interest response contains personal data, its processing for evaluating interest in DropMind MCP is based on the controller’s legitimate interest in understanding demand for the product (Article 6(1)(f) of the GDPR), without overriding your rights. Responses submitted without an email address do not contain your name or email address, but see section 4 about Tally-generated technical identifiers.</p>
+          <p>Joining the waiting list is free and does not require any payment or commitment. Providing an email address is optional; if you do not provide it, you can still submit an interest response but you will not receive email updates.</p>
+        </section>
+
+        <section aria-labelledby="data">
+          <h2 id="data">4. Categories of personal data and technical metadata</h2>
+          <p>The form collects the following data:</p>
+          <ul>
+            <li><strong>Interest response</strong> — required: one of “Yes, I’d consider using it.”, “Maybe, I’d like to know more.” or “I’m just curious.”.</li>
+            <li><strong>Email address</strong> — optional, only if you choose to provide it.</li>
+            <li><strong>Record of your consent</strong> — if you tick the optional consent checkbox, the fact and content of that consent.</li>
+          </ul>
+          <p>No name, postal address, tax code or other personal details are requested.</p>
+          <p><strong>Tally-generated technical metadata.</strong> According to Tally’s public documentation, Tally automatically generates a <strong>Submission ID</strong> for each submission and a <strong>Respondent ID</strong> (a random UUID) for each respondent; the Respondent ID is stored in the respondent’s browser local storage and is persistent across forms in the same Tally workspace. Tally also states that it does not store IP addresses with form submissions; if optional duplicate-submission prevention based on IP address is enabled, Tally stores only a hashed value to recognise repeat submissions. Tally’s Cookie Notice states that its website uses essential cookies, including in connection with filling out forms.</p>
+          <p><strong>Not strictly anonymous.</strong> A response submitted without an email address does not contain your name or email address, but it is not strictly anonymous from Tally’s perspective: Tally still generates and stores the Submission ID and Respondent ID linked to that response. For this reason, this notice describes a response without email as a response without contact details, not as an anonymous response.</p>
+          <p>The form does not use hidden fields, UTM tracking fields, tracking pixels, analytics integrations or external integrations.</p>
+        </section>
+
+        <section aria-labelledby="tally">
+          <h2 id="tally">5. Form provider: Tally</h2>
+          <p>The waiting list form is provided by <strong>Tally BV</strong>, Sint-Pietersnieuwstraat 11, 9000 Gent, Belgium, through <a href="https://tally.so" target="_blank" rel="noopener noreferrer">tally.so</a>.</p>
+          <p>Tally acts as a <strong>data processor</strong> for form responses on our behalf under its Data Processing Agreement; we remain the data controller for the waiting list. Tally acts as a data controller for the account data of its own customers.</p>
+          <p>Tally email notifications are not used for this form, and no external email service is integrated with the website for the waiting list.</p>
+          <p>Tally’s official documents are available here:</p>
+          <ul>
+            <li><a href="https://tally.so/help/privacy-policy" target="_blank" rel="noopener noreferrer">Tally Privacy Notice</a></li>
+            <li><a href="https://tally.so/help/data-processing-agreement" target="_blank" rel="noopener noreferrer">Tally Data Processing Agreement</a></li>
+            <li><a href="https://tally.so/help/gdpr" target="_blank" rel="noopener noreferrer">Tally GDPR information and subprocessor list</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="transfers">
+          <h2 id="transfers">6. Service providers and international transfers</h2>
+          <p>Tally’s published documentation states that form data is stored in Europe. Tally’s published subprocessor list identifies <strong>Google Cloud</strong> (hosting and storage, Belgium) as a service provider that may process form submissions. It also lists <strong>Cloudflare</strong> (storage, EU) for optional file uploads, <strong>SendGrid</strong> (email, United States) for optional form email notifications, and <strong>Stripe</strong> (payments, United States) for optional payment forms. The waiting list form does not use file uploads or payments, and Tally email notifications are not enabled for the form.</p>
+          <p>Tally’s Data Processing Agreement states that personal data may be transferred outside the European Economic Area only by exception and where necessary to perform the agreement, under standard contractual clauses or another lawful transfer mechanism, with prior information to the controller. Tally’s current subprocessor list is published on its <a href="https://tally.so/help/gdpr" target="_blank" rel="noopener noreferrer">GDPR page</a>.</p>
+        </section>
+
+        <section aria-labelledby="retention">
+          <h2 id="retention">7. Retention, withdrawal of consent and deletion</h2>
+          <p>Waiting list data are kept for a maximum of <strong>12 months from the date of collection</strong>. Data of email contacts are deleted earlier if you withdraw your consent. You may also ask us to delete your response or other data at any time.</p>
+          <p>You can withdraw your consent at any time by emailing <a href="mailto:info@oldany.it">info@oldany.it</a>. Withdrawal does not affect the lawfulness of processing carried out before withdrawal. After withdrawal, we will stop sending you waiting-list updates and delete your email data without undue delay. You can also ask us to delete your data without withdrawing consent.</p>
+          <p>If you submitted a response without an email address, we may not be able to identify your response without additional details (for example, the approximate date of submission and the interest answer); we will help you locate it where possible.</p>
+        </section>
+
+        <section aria-labelledby="rights">
+          <h2 id="rights">8. Your rights and how to exercise them</h2>
+          <p>Under the GDPR, you have the right to:</p>
+          <ul>
+            <li>access your personal data;</li>
+            <li>rectify inaccurate personal data;</li>
+            <li>erase your personal data;</li>
+            <li>restrict the processing of your personal data;</li>
+            <li>receive your personal data in a portable format;</li>
+            <li>object to the processing of your personal data;</li>
+            <li>withdraw your consent at any time.</li>
+          </ul>
+          <p>To exercise any of these rights, email <a href="mailto:info@oldany.it">info@oldany.it</a>. We may ask for the information needed to identify your request, and we will respond within the time limits set by the GDPR.</p>
+          <p>The waiting list does not involve automated decision-making or profiling.</p>
+        </section>
+
+        <section aria-labelledby="complaint">
+          <h2 id="complaint">9. Right to lodge a complaint</h2>
+          <p>You have the right to lodge a complaint with the Italian data protection authority, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener noreferrer">www.garanteprivacy.it</a>), or with the supervisory authority of the EU Member State where you live or work.</p>
+        </section>
+
+        <section aria-labelledby="website">
+          <h2 id="website">10. The DropMind website</h2>
+          <p>The DropMind website does not collect your email address and does not use analytics or advertising cookies. It stores only your theme preference (Auto, Light or Dark) in your browser’s local storage. The waiting list form is hosted externally by Tally and is described in this notice.</p>
+        </section>
+
+        <div class="legal-callout">
+          <p>For any privacy question or request about the DropMind MCP waiting list, contact <a href="mailto:info@oldany.it">info@oldany.it</a>.</p>
+        </div>
+
+        <div class="legal-back">
+          <a class="btn btn-primary" href="../">
+            Back to DropMind
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="thanks-footer">
+    <div class="container">
+      <p>© <span data-year>2026</span> DropMind Project. DropMind is released under AGPL-3.0.</p>
+      <p>DropMind MCP is a separate commercial product in development.</p>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="live-region" aria-live="polite"></div>
+
+  <script src="../assets/js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

@@ -2236,6 +2236,79 @@ kbd {
   color: var(--text);
 }
 
+.mcp-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 18px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.mcp-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.mcp-features .icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  color: var(--accent-light);
+}
+
+.mcp-price {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.mcp-waitlist {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin: 0 0 18px;
+}
+
+.mcp-waitlist-btn {
+  white-space: normal;
+  text-align: center;
+}
+
+.mcp-waitlist-note {
+  flex: 1 1 260px;
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.mcp-privacy {
+  margin: 0 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-soft);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.mcp-privacy strong {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.mcp-privacy a {
+  color: var(--accent-light);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .status-pill {
   display: inline-flex;
   align-items: center;
@@ -2496,6 +2569,252 @@ kbd {
 .link-card:hover .link-card-arrow {
   color: var(--accent-light);
   transform: translate(2px, -2px);
+}
+
+/* ---------- Thank you page ---------- */
+
+.thanks-header .header-actions {
+  margin-left: auto;
+}
+
+.thanks-main {
+  display: grid;
+  place-items: center;
+  padding: clamp(48px, 8vw, 96px) 0;
+  background: var(--bg);
+}
+
+.thanks-card {
+  position: relative;
+  overflow: hidden;
+  width: min(680px, 100%);
+  margin-inline: auto;
+  padding: clamp(32px, 5vw, 56px);
+  border: 1px solid var(--purple-border);
+  border-radius: 28px;
+  background: linear-gradient(135deg, rgba(99, 11, 215, 0.20) 0%, rgba(15, 23, 42, 0.55) 38%, rgba(37, 99, 235, 0.16) 100%);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+:root[data-theme="light"] .thanks-card {
+  background: linear-gradient(135deg, rgba(99, 11, 215, 0.10) 0%, rgba(255, 255, 255, 0.86) 42%, rgba(37, 99, 235, 0.08) 100%);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.10);
+}
+
+.thanks-glow {
+  position: absolute;
+  top: -200px;
+  right: -160px;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(142, 31, 230, 0.42), transparent 65%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.thanks-icon {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--grad-brand);
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(99, 11, 215, 0.35);
+}
+
+.thanks-icon .icon {
+  width: 27px;
+  height: 27px;
+  stroke-width: 2.4;
+}
+
+.thanks-card .mcp-label {
+  position: relative;
+  z-index: 1;
+  margin-top: 22px;
+}
+
+.thanks-card h1 {
+  position: relative;
+  z-index: 1;
+  margin: 18px 0 14px;
+  font-size: clamp(2.1rem, 5vw, 3.1rem);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  color: var(--text-strong);
+}
+
+.thanks-lead {
+  position: relative;
+  z-index: 1;
+  max-width: 44ch;
+  margin: 0 auto 10px;
+  font-size: clamp(1.02rem, 1.3vw, 1.14rem);
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.thanks-text {
+  position: relative;
+  z-index: 1;
+  max-width: 46ch;
+  margin: 0 auto 28px;
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: var(--text-muted);
+}
+
+.thanks-actions {
+  position: relative;
+  z-index: 1;
+}
+
+.thanks-footer {
+  padding: 22px 0 32px;
+  border-top: 1px solid var(--border-soft);
+  background: var(--bg);
+}
+
+.thanks-footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  font-size: 0.76rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.thanks-footer p {
+  margin: 0;
+}
+
+/* ---------- Privacy notice ---------- */
+
+.legal-main {
+  padding: clamp(40px, 6vw, 72px) 0;
+  background: var(--bg);
+}
+
+.legal-card {
+  position: relative;
+  overflow: hidden;
+  width: min(860px, 100%);
+  margin-inline: auto;
+  padding: clamp(28px, 5vw, 56px);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow-md);
+}
+
+.legal-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: var(--grad-brand);
+}
+
+.legal-head .mcp-label {
+  margin-top: 0;
+}
+
+.legal-card h1 {
+  margin: 18px 0 10px;
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  color: var(--text-strong);
+}
+
+.legal-meta {
+  margin: 0 0 18px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.legal-intro {
+  margin: 0 0 8px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.legal-card h2 {
+  margin: 30px 0 10px;
+  font-size: clamp(1.18rem, 2vw, 1.45rem);
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--text-strong);
+}
+
+.legal-card p,
+.legal-card li {
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.legal-card p {
+  margin: 0 0 12px;
+}
+
+.legal-card ul {
+  margin: 0 0 14px;
+  padding-left: 20px;
+}
+
+.legal-card li {
+  margin-bottom: 6px;
+}
+
+.legal-card li::marker {
+  color: var(--accent-light);
+}
+
+.legal-card a {
+  color: var(--accent-light);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-card a:hover {
+  color: var(--accent-bright);
+}
+
+.legal-card strong {
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
+.legal-callout {
+  margin: 16px 0 20px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-soft);
+  border-left: 3px solid var(--purple);
+  border-radius: 0 12px 12px 0;
+  background: var(--control-bg);
+}
+
+.legal-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-back {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-soft);
 }
 
 /* ---------- Footer ---------- */
@@ -2803,6 +3122,7 @@ kbd {
     grid-column: span 12;
   }
 
+  .mcp-features,
   .mcp-facts {
     grid-template-columns: 1fr;
   }
@@ -2871,6 +3191,17 @@ kbd {
 
   .mcp-panel {
     padding: 24px 18px;
+    border-radius: 22px;
+  }
+
+  .mcp-waitlist-btn,
+  .thanks-actions .btn {
+    width: 100%;
+  }
+
+  .thanks-card,
+  .legal-card {
+    padding: 28px 20px;
     border-radius: 22px;
   }
 
